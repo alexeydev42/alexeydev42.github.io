@@ -1,4 +1,12 @@
-import type { Contact, Language, PortfolioContent, Project, SkillGroup, Certificate } from './types'
+import type {
+  Contact,
+  Language,
+  PortfolioContent,
+  Project,
+  SkillGroup,
+  Certificate,
+  ExperienceEntry,
+} from './types'
 
 export const content: Record<Language, PortfolioContent> = {
   en: {
@@ -11,17 +19,19 @@ export const content: Record<Language, PortfolioContent> = {
     },
     navigation: [
       { id: 'about', title: 'About' },
+      { id: 'experience', title: 'Experience' },
       { id: 'projects', title: 'Projects' },
       { id: 'skills', title: 'Skills' },
       { id: 'certificates', title: 'Certificates' },
     ],
     about: [
-      'I’m a frontend developer, mainly working with React and TypeScript. I build projects of my own, working with APIs, state management, local data persistence, testing and CI, and I also contribute to open-source projects.',
-      'In 2026, I completed the Frontend Developer program at Yandex Practicum. During the program, I built individual projects and worked with a team on SkillSwap, which is featured here. After graduating, I continued improving my course projects and then moved on to projects of my own, including PhraseCue, which I took from an idea to its first public release and continue to develop.',
+      'I’m a frontend developer, mainly working with React and TypeScript. I’m currently doing an internship at Pointpulse, developing my own projects and contributing to open-source projects. I have experience working with APIs, state management, local data persistence, automated testing and CI.',
+      'In 2026, I completed the Frontend Developer program at Yandex Practicum, where I built individual projects and worked with a team on SkillSwap. After graduating, I continued improving my course projects and built my own application, PhraseCue, which I took from an idea to its first public release and continue to develop.',
       'Before moving into frontend development, I spent several years working in motion design. It’s no longer my main focus, but that experience taught me to pay attention to rhythm, motion and visual details in interfaces.',
     ],
     sectionTitles: {
       about: 'About',
+      experience: 'Experience',
       projects: 'Projects',
       skills: 'Skills',
       certificates: 'Certificates',
@@ -90,17 +100,19 @@ export const content: Record<Language, PortfolioContent> = {
     },
     navigation: [
       { id: 'about', title: 'Обо мне' },
+      { id: 'experience', title: 'Опыт' },
       { id: 'projects', title: 'Проекты' },
       { id: 'skills', title: 'Навыки' },
       { id: 'certificates', title: 'Сертификаты' },
     ],
     about: [
-      'Я фронтенд-разработчик, в основном работаю с React и TypeScript. Разрабатываю собственные проекты, работаю с API, управлением состоянием, локальным хранением данных, тестированием и CI, а также участвую в open-source проектах.',
-      'В 2026 году закончил курс «Фронтенд-разработчик» в Яндекс Практикуме. Во время обучения делал самостоятельные проекты и участвовал в командной разработке SkillSwap, который представлен здесь. После курса продолжил развивать учебные проекты, а затем перешёл к собственным — в том числе PhraseCue, который довёл от идеи до первой публичной версии и продолжаю развивать дальше.',
+      'Я фронтенд-разработчик, в основном работаю с React и TypeScript. Сейчас прохожу стажировку в Pointpulse, развиваю собственные проекты и участвую в open-source проектах. Работал с API, управлением состоянием, локальным хранением данных, автоматизированным тестированием и CI.',
+      'В 2026 году закончил курс «Фронтенд-разработчик» в Яндекс Практикуме. Во время обучения делал самостоятельные проекты и участвовал в командной разработке SkillSwap. После курса продолжил дорабатывать учебные проекты, а также разработал собственное приложение PhraseCue, которое довёл от идеи до первой публичной версии и продолжаю развивать.',
       'До фронтенда я несколько лет занимался моушн-дизайном. Сейчас это не основное направление, но этот опыт приучил меня обращать внимание на ритм, движение и визуальные детали интерфейса.',
     ],
     sectionTitles: {
       about: 'Обо мне',
+      experience: 'Опыт',
       projects: 'Проекты',
       skills: 'Навыки',
       certificates: 'Сертификаты',
@@ -160,6 +172,32 @@ export const content: Record<Language, PortfolioContent> = {
       'Анонимная статистика посещений собирается с помощью Cloudflare Web Analytics. Аналитические cookies не используются.',
   },
 }
+
+export const experience: ExperienceEntry[] = [
+  {
+    id: 'pointpulse',
+    company: 'Pointpulse',
+    url: 'https://pointpulse.ru/',
+    role: {
+      en: 'Frontend Developer Intern',
+      ru: 'Стажёр-фронтенд-разработчик',
+    },
+    period: {
+      en: 'November 2026 – Present',
+      ru: 'Ноябрь 2026 — настоящее время',
+    },
+    description: {
+      en: [
+        'Pointpulse is a tech community where people starting out in IT gain hands-on experience working in teams. I work on the interface of ControlSpace, a platform that helps teams manage projects and track their work. I use React and TypeScript to fix UI bugs, including differences between the interface and the Figma designs in light and dark themes.',
+        'When a ticket and its design disagree, I clarify the expected behavior with QA. I verify my fixes locally in Docker and across multiple browsers, then open merge requests in GitLab for review.',
+      ],
+      ru: [
+        'Pointpulse — IT-сообщество, где начинающие специалисты получают опыт командной разработки. Я работаю над интерфейсом ControlSpace, платформы для управления проектами и анализа работы команд. На React и TypeScript исправляю дефекты интерфейса, в том числе расхождения с макетами Figma в светлой и тёмной темах.',
+        'Если описание задачи расходится с макетом, уточняю ожидаемое поведение у тестировщика. Проверяю правки локально в Docker и в нескольких браузерах, затем открываю merge request в GitLab и передаю изменения на ревью.',
+      ],
+    },
+  },
+]
 
 export const projects: Project[] = [
   {

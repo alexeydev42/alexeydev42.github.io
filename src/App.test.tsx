@@ -73,6 +73,64 @@ describe('language behavior', () => {
   })
 })
 
+describe('Experience section', () => {
+  it('renders the experience section and company link', () => {
+    renderApp()
+
+    expect(screen.getByRole('heading', { level: 2, name: 'Experience' })).toBeInTheDocument()
+
+    expect(
+      screen.getByRole('heading', {
+        level: 3,
+        name: /Frontend Developer Intern/,
+      }),
+    ).toBeInTheDocument()
+
+    const companyLink = screen.getByRole('link', { name: 'Pointpulse' })
+
+    expect(companyLink).toHaveAttribute('href', 'https://pointpulse.ru/')
+    expect(companyLink).toHaveAttribute('target', '_blank')
+    expect(companyLink).toHaveAttribute('rel', 'noopener noreferrer')
+  })
+
+  it('switches the experience section to Russian', async () => {
+    const user = userEvent.setup()
+
+    renderApp()
+
+    await user.click(screen.getByRole('button', { name: 'Switch to Russian' }))
+
+    expect(screen.getByRole('heading', { level: 2, name: 'Опыт' })).toBeInTheDocument()
+
+    expect(
+      screen.getByRole('heading', {
+        level: 3,
+        name: /Стажёр-фронтенд-разработчик/,
+      }),
+    ).toBeInTheDocument()
+
+    expect(screen.getByRole('link', { name: 'Pointpulse' })).toHaveAttribute(
+      'href',
+      'https://pointpulse.ru/',
+    )
+  })
+
+  it('navigates to the experience section', async () => {
+    const user = userEvent.setup()
+
+    renderApp()
+
+    const navigationLink = screen.getByRole('link', { name: 'Experience' })
+
+    expect(navigationLink).toHaveAttribute('href', '/#experience')
+    expect(document.getElementById('experience')).toBeInTheDocument()
+
+    await user.click(navigationLink)
+
+    expect(Element.prototype.scrollIntoView).toHaveBeenCalled()
+  })
+})
+
 describe('PhraseCue page', () => {
   it('renders the project page and its sections', () => {
     renderApp('/projects/phrase-cue/')

@@ -1,6 +1,6 @@
 export type Language = 'en' | 'ru'
 
-export type SectionId = 'about' | 'projects' | 'skills' | 'certificates'
+export type SectionId = 'about' | 'experience' | 'projects' | 'skills' | 'certificates'
 
 export interface LocalizedText {
   en: string
@@ -45,6 +45,7 @@ export interface HeroContent {
 
 export interface SectionTitles {
   about: string
+  experience: string
   projects: string
   skills: string
   certificates: string
@@ -72,4 +73,13 @@ export interface Certificate {
   image: LocalizedText
   url?: LocalizedText
   date?: string
+}
+
+export interface ExperienceEntry {
+  id: string
+  company: string
+  url: string
+  role: LocalizedText
+  period: LocalizedText
+  description: Record<Language, string[]>
 }
