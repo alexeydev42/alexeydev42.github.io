@@ -1,8 +1,16 @@
 import { useEffect, useState } from 'react'
-import { content, contacts, projects, skillGroups, certificates } from './content/portfolio'
+import {
+  content,
+  contacts,
+  experience,
+  projects,
+  skillGroups,
+  certificates,
+} from './content/portfolio'
 import type { Language } from './content/types'
 import { Hero } from './components/Hero/Hero'
 import { About } from './components/About/About'
+import { Experience } from './components/Experience/Experience'
 import { Projects } from './components/Projects/Projects'
 import { Skills } from './components/Skills/Skills'
 import { Footer } from './components/Footer/Footer'
@@ -111,6 +119,12 @@ function App() {
                 <About
                   title={currentContent.sectionTitles.about}
                   paragraphs={currentContent.about}
+                />
+
+                <Experience
+                  title={currentContent.sectionTitles.experience}
+                  experience={experience}
+                  language={language}
                 />
 
                 <Projects

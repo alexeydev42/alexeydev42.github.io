@@ -1,0 +1,90 @@
+.experience {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.entries {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+  max-width: 640px;
+}
+
+.entry {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.entryHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.entryTitle {
+  font-size: var(--font-size-title);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-heading);
+  color: var(--color-text-primary);
+}
+
+.period {
+  font-size: var(--font-size-body-small);
+  line-height: var(--line-height-ui);
+  color: var(--color-text-secondary);
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+}
+
+.paragraph {
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+  color: var(--color-text-secondary);
+}
+
+.companyLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-4);
+  color: var(--color-text-primary);
+  transition:
+    color 0.2s ease,
+    text-shadow 0.2s ease;
+}
+
+.linkArrow {
+  display: inline-block;
+  line-height: 1;
+  transition: transform 0.2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .companyLink:hover,
+  .companyLink:focus-visible {
+    color: var(--color-accent);
+    text-shadow: 0 0 8px rgb(71 209 232 / 35%);
+  }
+
+  .companyLink:hover .linkArrow,
+  .companyLink:focus-visible .linkArrow {
+    transform: translate(3px, -3px);
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .companyLink,
+  .linkArrow {
+    transition-duration: 0s;
+  }
+
+  .companyLink:active {
+    color: var(--color-accent);
+    text-shadow: 0 0 8px rgb(71 209 232 / 35%);
+  }
+}
