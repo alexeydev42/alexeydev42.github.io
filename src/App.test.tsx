@@ -86,7 +86,7 @@ describe('Experience section', () => {
       }),
     ).toBeInTheDocument()
 
-    const companyLink = screen.getByRole('link', { name: 'Pointpulse' })
+    const companyLink = screen.getByRole('link', { name: 'PointPulse' })
 
     expect(companyLink).toHaveAttribute('href', 'https://pointpulse.ru/')
     expect(companyLink).toHaveAttribute('target', '_blank')
@@ -105,11 +105,11 @@ describe('Experience section', () => {
     expect(
       screen.getByRole('heading', {
         level: 3,
-        name: /Стажёр-фронтенд-разработчик/,
+        name: /Фронтенд-разработчик \(стажёр\)/,
       }),
     ).toBeInTheDocument()
 
-    expect(screen.getByRole('link', { name: 'Pointpulse' })).toHaveAttribute(
+    expect(screen.getByRole('link', { name: 'PointPulse' })).toHaveAttribute(
       'href',
       'https://pointpulse.ru/',
     )
