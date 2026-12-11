@@ -2,7 +2,7 @@
 
 My personal portfolio website built with React, TypeScript and Vite.
 
-It presents my projects, skills and certificates, with English and Russian content, responsive layouts and interaction states for desktop, keyboard and touch devices.
+It presents my experience, projects, skills and certificates, with English and Russian content, responsive layouts and interaction states for desktop, keyboard and touch devices.
 
 **Live website:** [alexeydev42.com](https://alexeydev42.com/)
 
@@ -12,6 +12,7 @@ It presents my projects, skills and certificates, with English and Russian conte
 
 - Responsive layout for desktop, tablet and mobile.
 - English and Russian versions with persisted language selection.
+- Experience section describing my frontend development internship at PointPulse and work on ControlSpace.
 - Four featured projects: PhraseCue, SkillSwap, Stellar Burgers and Portfolio Website.
 - Dedicated PhraseCue case study with detailed explanations, screenshots and links to the live app and source code.
 - Client-side navigation between the main page and the project case study.
@@ -37,7 +38,7 @@ Shared components handle language switching, contact links and image previews. T
 
 Interactive states are adapted for mouse, keyboard and touch input, with reduced-motion preferences respected.
 
-Application tests cover language switching, navigation, page metadata and image previews. GitHub Actions runs linting, formatting checks, tests and the production build.
+Application tests cover language switching, navigation, experience content, external links, page metadata and image previews. GitHub Actions runs linting, formatting checks, tests and the production build.
 
 ## Tech stack
 
