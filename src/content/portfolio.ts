@@ -25,7 +25,7 @@ export const content: Record<Language, PortfolioContent> = {
       { id: 'certificates', title: 'Certificates' },
     ],
     about: [
-      'I’m a frontend developer, mainly working with React and TypeScript. I’m currently doing an internship at Pointpulse, developing my own projects and contributing to open-source projects. I have experience working with APIs, state management, local data persistence, automated testing and CI.',
+      'I’m a frontend developer, mainly working with React and TypeScript. I’m currently doing an internship at PointPulse, developing my own projects and contributing to open-source projects. I have experience working with APIs, state management, local data persistence, automated testing and CI.',
       'In 2026, I completed the Frontend Developer program at Yandex Practicum, where I built individual projects and worked with a team on SkillSwap. After graduating, I continued improving my course projects and built my own application, PhraseCue, which I took from an idea to its first public release and continue to develop.',
       'Before moving into frontend development, I spent several years working in motion design. It’s no longer my main focus, but that experience taught me to pay attention to rhythm, motion and visual details in interfaces.',
     ],
@@ -106,7 +106,7 @@ export const content: Record<Language, PortfolioContent> = {
       { id: 'certificates', title: 'Сертификаты' },
     ],
     about: [
-      'Я фронтенд-разработчик, в основном работаю с React и TypeScript. Сейчас прохожу стажировку в Pointpulse, развиваю собственные проекты и участвую в open-source проектах. Работал с API, управлением состоянием, локальным хранением данных, автоматизированным тестированием и CI.',
+      'Я фронтенд-разработчик, в основном работаю с React и TypeScript. Сейчас прохожу стажировку в PointPulse, развиваю собственные проекты и участвую в open-source проектах. Работал с API, управлением состоянием, локальным хранением данных, автоматизированным тестированием и CI.',
       'В 2026 году закончил курс «Фронтенд-разработчик» в Яндекс Практикуме. Во время обучения делал самостоятельные проекты и участвовал в командной разработке SkillSwap. После курса продолжил дорабатывать учебные проекты, а также разработал собственное приложение PhraseCue, которое довёл от идеи до первой публичной версии и продолжаю развивать.',
       'До фронтенда я несколько лет занимался моушн-дизайном. Сейчас это не основное направление, но этот опыт приучил меня обращать внимание на ритм, движение и визуальные детали интерфейса.',
     ],
@@ -176,11 +176,11 @@ export const content: Record<Language, PortfolioContent> = {
 export const experience: ExperienceEntry[] = [
   {
     id: 'pointpulse',
-    company: 'Pointpulse',
+    company: 'PointPulse',
     url: 'https://pointpulse.ru/',
     role: {
       en: 'Frontend Developer Intern',
-      ru: 'Стажёр-фронтенд-разработчик',
+      ru: 'Фронтенд-разработчик (стажёр)',
     },
     period: {
       en: 'November 2026 – Present',
@@ -188,11 +188,11 @@ export const experience: ExperienceEntry[] = [
     },
     description: {
       en: [
-        'Pointpulse is a tech community where people starting out in IT gain hands-on experience working in teams. I work on the interface of ControlSpace, a platform that helps teams manage projects and track their work. I use React and TypeScript to fix UI bugs, including differences between the interface and the Figma designs in light and dark themes.',
+        'PointPulse is a tech community where people starting out in IT gain hands-on experience working in teams. I work on the interface of ControlSpace, a platform that helps teams manage projects and track their work. I use React and TypeScript to fix UI bugs, including differences between the interface and the Figma designs in light and dark themes.',
         'When a ticket and its design disagree, I clarify the expected behavior with QA. I verify my fixes locally in Docker and across multiple browsers, then open merge requests in GitLab for review.',
       ],
       ru: [
-        'Pointpulse — IT-сообщество, где начинающие специалисты получают опыт командной разработки. Я работаю над интерфейсом ControlSpace, платформы для управления проектами и анализа работы команд. На React и TypeScript исправляю дефекты интерфейса, в том числе расхождения с макетами Figma в светлой и тёмной темах.',
+        'PointPulse — IT-сообщество, где начинающие специалисты получают опыт командной разработки. Я работаю над интерфейсом ControlSpace, платформы для управления проектами и анализа работы команд. На React и TypeScript исправляю дефекты интерфейса, в том числе расхождения с макетами Figma в светлой и тёмной темах.',
         'Если описание задачи расходится с макетом, уточняю ожидаемое поведение у тестировщика. Проверяю правки локально в Docker и в нескольких браузерах, затем открываю merge request в GitLab и передаю изменения на ревью.',
       ],
     },
@@ -248,8 +248,8 @@ export const projects: Project[] = [
     name: 'Portfolio Website',
     image: '/images/projects/portfolio.webp',
     description: {
-      en: 'My personal portfolio website built with React and TypeScript. It showcases my projects, including a dedicated PhraseCue case study, as well as my training certificates. The site features responsive layouts, English and Russian versions, image previews, section navigation, and keyboard and touch interactions. Key UI interactions are covered by automated tests.',
-      ru: 'Мой личный сайт-портфолио на React и TypeScript. Здесь представлены мои проекты, в том числе отдельная страница с подробным описанием PhraseCue, а также сертификаты об обучении. Реализованы адаптивная вёрстка, русская и английская версии, просмотр изображений, навигация по разделам и поддержка управления с клавиатуры и сенсорных устройств. Основные сценарии взаимодействия покрыты автоматическими тестами.',
+      en: 'My personal portfolio website built with React and TypeScript. It showcases my professional experience, projects, including a dedicated PhraseCue case study, and training certificates. The site features responsive layouts, English and Russian versions, image previews, section navigation, and keyboard and touch interactions. Key UI interactions are covered by automated tests.',
+      ru: 'Мой личный сайт-портфолио на React и TypeScript. Здесь представлены мой профессиональный опыт, проекты, в том числе отдельная страница с подробным описанием PhraseCue, и сертификаты об обучении. Реализованы адаптивная вёрстка, русская и английская версии, просмотр изображений, навигация по разделам и поддержка управления с клавиатуры и сенсорных устройств. Основные сценарии взаимодействия покрыты автоматическими тестами.',
     },
     technologies: ['React', 'TypeScript', 'Vite', 'CSS Modules'],
     repository: 'https://github.com/alexeydev42/alexeydev42.github.io',
